@@ -1,0 +1,1 @@
+print("Labo discreta")
